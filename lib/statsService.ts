@@ -110,9 +110,12 @@ const VC_MAP: Record<string, string> = {
   "45": "2.0.9",
   "46": "2.0.10",
   "47": "2.0.11",
+  "48": "2.0.12",
+  "49": "2.1.0",
 };
 
 const ANDROID_API_LABELS: Record<string, string> = {
+  "37": "Android 17 (API 37)",
   "36": "Android 16 (API 36)",
   "35": "Android 15 (API 35)",
   "34": "Android 14 (API 34)",

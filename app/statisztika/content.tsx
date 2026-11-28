@@ -1079,7 +1079,7 @@ export default function StatsContent({ initialStats }: { initialStats: PublicSta
           </h3>
           <p className="mt-1 text-xs text-muted">
             {hu
-              ? "Aktív eszközök API-szint szerinti megoszlása (Android 12 – Android 16)."
+              ? "Aktív eszközök API-szint szerinti megoszlása (Android 12 – Android 17)."
               : "Active devices broken down by Android SDK / API level."}
           </p>
 
