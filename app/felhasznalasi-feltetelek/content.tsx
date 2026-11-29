@@ -21,14 +21,17 @@ export default function TermsPage() {
         <>
           <h2>1. Mi ez a szolgáltatás</h2>
           <p>
-            Az NHNK (Nem Hivatalos Neptun Kliens) egy ingyenes, nyílt forráskódú Android
-            alkalmazás, amely a Neptun tanulmányi rendszer adatainak megjelenítésére szolgál. Az
-            alkalmazás a saját Neptun-hozzáféréseddel, a te nevedben kommunikál az intézményed
-            kiszolgálójával.
+            Az NHNK (Nem Hivatalos Neptun Kliens) egy ingyenes, nyílt forráskódú kliensalkalmazás
+            (Android, iOS és webes bemutató változatban), amely a Neptun tanulmányi rendszer
+            adatainak megjelenítésére szolgál. Az alkalmazás a saját Neptun-hozzáféréseddel, a te
+            nevedben kommunikál az intézményed kiszolgálójával. Az Androidos és webes változatot{" "}
+            {site.author}, míg az iOS változatot {site.iosAuthor} egymástól független
+            magánszemélyként adja ki (lásd a 10. pontot).
           </p>
           <p>
-            Ha az alkalmazást harmadik fél platformjáról (például a Google Play áruházból) töltöd
-            le, a platform használatára annak saját felhasználási feltételei is irányadók.
+            Ha az alkalmazást harmadik fél platformjáról (például a Google Play áruházból vagy az
+            Apple App Store-ból) töltöd le, a platform használatára annak saját felhasználási
+            feltételei is irányadók.
           </p>
 
           <h2>2. Nem hivatalos státusz és védjegyek</h2>
@@ -92,9 +95,15 @@ export default function TermsPage() {
             átlagszámítás vagy adatvesztés.
           </p>
           <p>
-            Vállalod, hogy mentesíted a fejlesztőt minden olyan követelés, kár vagy jogi eljárás
-            alól, amely az alkalmazás általad történő visszaélésszerű használatából vagy a jelen
-            feltételek megszegéséből ered.
+            A fenti korlátozás nem zárja ki és nem korlátozza a felelősséget szándékos
+            szerződésszegésért, az emberi életben, testi épségben vagy egészségben okozott károkért,
+            továbbá semmilyen olyan felelősségért, amely a Ptk. 6:152. § vagy más kötelező
+            fogyasztóvédelmi jogszabály alapján nem zárható ki.
+          </p>
+          <p>
+            A kötelező fogyasztóvédelmi jogszabályok által megengedett mértékben vállalod, hogy
+            mentesíted a fejlesztőt az olyan jogszerű harmadik feles követelésekkel szemben, amelyek
+            kifejezetten a te visszaélésszerű, jogosulatlan használatodból erednek.
           </p>
 
           <h2>7. Licenc</h2>
@@ -123,8 +132,9 @@ export default function TermsPage() {
 
           <h2>9. Alkalmazandó jog és részleges érvénytelenség</h2>
           <p>
-            A jelen feltételekre Magyarország joga irányadó, a kollíziós szabályok alkalmazása
-            nélkül.
+            A jelen feltételekre Magyarország joga irányadó, a Róma I. rendelet (593/2008/EK
+            rendelet 6. cikk) értelmében a fogyasztó szokásos tartózkodási helye szerinti EGT-állam
+            kötelező fogyasztóvédelmi rendelkezéseinek sérelme nélkül.
           </p>
           <p>
             Ha a jelen feltételek bármely rendelkezését az illetékes bíróság érvénytelennek vagy
@@ -172,13 +182,15 @@ export default function TermsPage() {
           <h2>1. What this service is</h2>
           <p>
             NHNK (Nem Hivatalos Neptun Kliens / Unofficial Neptun Client) is a free, open-source
-            Android application for viewing data from the Neptun student information system. It
-            communicates with your institution&rsquo;s server on your behalf, using your own Neptun
-            credentials.
+            client application (available for Android, iOS, and as a web demo) for viewing data
+            from the Neptun student information system. It communicates with your
+            institution&rsquo;s server on your behalf, using your own Neptun credentials. The
+            Android/Web and iOS versions are published independently by their respective developers
+            named in Section 10.
           </p>
           <p>
-            If you downloaded the app from a third-party platform such as Google Play, your use of
-            that platform is also subject to its respective terms of service.
+            If you downloaded the app from a third-party platform such as Google Play or the Apple
+            App Store, your use of that platform is also subject to its respective terms of service.
           </p>
 
           <h2>2. Unofficial status and trademarks</h2>
@@ -240,8 +252,14 @@ export default function TermsPage() {
             loss.
           </p>
           <p>
-            You agree to indemnify and hold harmless the developer from any claims, damages, or
-            legal actions arising out of your misuse of the app or violation of these terms.
+            Nothing in these terms excludes or limits liability for intentional breach, injury to
+            life, body or health, or any liability that cannot legally be excluded under the
+            Hungarian Civil Code (Ptk. § 6:152) or applicable mandatory consumer-protection law.
+          </p>
+          <p>
+            To the extent permitted by mandatory consumer-protection law, you agree to indemnify the
+            developer against lawful third-party claims directly caused by your abusive or
+            unauthorised use of the application.
           </p>
 
           <h2>7. Licence</h2>
@@ -271,8 +289,9 @@ export default function TermsPage() {
 
           <h2>9. Governing law and severability</h2>
           <p>
-            These terms are governed by the law of Hungary, without regard to its conflict of law
-            provisions.
+            These terms are governed by the law of Hungary, without prejudice to mandatory
+            consumer-protection provisions applicable in the EU/EEA country where you habitually
+            reside (Regulation (EC) No 593/2008, Rome I Art. 6).
           </p>
           <p>
             If any provision of these terms is found to be invalid or unenforceable by a court of

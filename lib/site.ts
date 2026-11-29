@@ -46,7 +46,7 @@ export const site = {
     neptunMobile: "https://github.com/zoligamer/Neptun-Mobile-fork",
   },
   /** Kept in one place so legal pages and the About screen can quote the same date. */
-  legalLastUpdated: "2026-11-22",
+  legalLastUpdated: "2026-11-29",
 } as const;
 
 export type DonationMethod = {

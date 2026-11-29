@@ -86,6 +86,13 @@ export default function ImpressumPage() {
                 https://vipy.hu
               </a>
             </li>
+            <li>
+              <strong>CDN / fordított proxy és DDoS védelem:</strong> Cloudflare, Inc. (
+              <a href="https://www.cloudflare.com" target="_blank" rel="noopener noreferrer">
+                https://www.cloudflare.com
+              </a>
+              )
+            </li>
           </ul>
 
           <h2>3. Jognyilatkozat</h2>
@@ -165,6 +172,13 @@ export default function ImpressumPage() {
               <a href="https://vipy.hu" target="_blank" rel="noopener noreferrer">
                 https://vipy.hu
               </a>
+            </li>
+            <li>
+              <strong>CDN / reverse proxy and DDoS protection:</strong> Cloudflare, Inc. (
+              <a href="https://www.cloudflare.com" target="_blank" rel="noopener noreferrer">
+                https://www.cloudflare.com
+              </a>
+              )
             </li>
           </ul>
 

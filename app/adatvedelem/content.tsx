@@ -19,13 +19,21 @@ export default function PrivacyPage() {
     >
       {hu ? (
         <>
-          <h2>1. Az adatkezelő és a fejlesztők</h2>
+          <h2>1. A fejlesztők és az adatkezelési szerepek</h2>
           <p>
             Az NHNK Androidos és webes változatát <strong>{site.author} ({site.authorHandle})</strong>,
             az iOS (Apple App Store) változatot pedig <strong>{site.iosAuthor} ({site.iosAuthorHandle})</strong>{" "}
             magánszemélyként fejleszti és adja ki. Adatvédelmi és jogi kapcsolat:{" "}
             <a href={`mailto:${site.legalEmail}`}>{site.legalEmail}</a> (általános megkeresés:{" "}
             <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>).
+          </p>
+          <p>
+            A kliensalkalmazásokban kezelt Neptun-adatok és hitelesítési adatok kizárólag a saját
+            készülékeden maradnak, azokat nem gyűjtjük és nem férünk hozzájuk, így e helyi
+            alkalmazásadatok tekintetében nem minősülünk GDPR szerinti adatkezelőnek. Közvetlen
+            e-mailes megkeresés vagy a weboldal kiszolgálása során átmenetileg kezelt technikai
+            adatok (például IP-cím a weboldal infrastruktúrájában) kapcsán járunk el érintettként /
+            adatkezelőként.
           </p>
           <p>
             Az NHNK <strong>független, nem hivatalos</strong> alkalmazás. Nem áll kapcsolatban a
@@ -125,6 +133,21 @@ export default function PrivacyPage() {
             tölti be. Ezek a kiszolgálók (mint minden webkiszolgáló) láthatják a kérés IP-címét,
             amire a Google, illetve a GitHub saját adatvédelmi tájékoztatója vonatkozik.
           </p>
+          <h3>5.5 Cloudflare (weboldal CDN és védelem)</h3>
+          <p>
+            Az nhnk.hu weboldal forgalma a Cloudflare, Inc. tartalomszolgáltató és biztonsági
+            hálózatán (fordított proxy, TLS, DDoS-védelem, gyorsítótárazás) keresztül halad át. Ennek
+            részeként a Cloudflare láthatja a weboldal látogatóinak IP-címét és a szokásos
+            HTTP-fejléceket; erre a Cloudflare saját adatvédelmi tájékoztatója irányadó.
+          </p>
+          <h3>5.6 Expo Updates (kizárólag az iOS alkalmazásban)</h3>
+          <p>
+            Az iOS alkalmazás az Expo frissítési szolgáltatásán (<code>u.expo.dev</code>, 650
+            Industries, Inc. / Expo) keresztül ellenőrizheti az alkalmazásfrissítéseket. E kérések
+            során az Expo szervere láthatja a készülék IP-címét, valamint az alapvető futtatókörnyezeti
+            és verzióinformációkat az Expo saját adatvédelmi tájékoztatója szerint. Az Android
+            alkalmazás nem használ Expót.
+          </p>
 
           <h2>6. Jelentkezés a zárt tesztre</h2>
           <p>
@@ -170,7 +193,7 @@ export default function PrivacyPage() {
 
           <h2>9. Gyermekek</h2>
           <p>
-            Az alkalmazás felsőoktatásban tanulóknak készült, és nem 13 év alatti gyermekeknek szól.
+            Az alkalmazás felsőoktatásban tanulóknak készült, és nem 16 év alatti gyermekeknek szól.
             Tudatosan nem gyűjtünk adatot gyermekektől, ahogy senki mástól sem.
           </p>
 
@@ -221,6 +244,13 @@ export default function PrivacyPage() {
                 https://vipy.hu
               </a>
             </li>
+            <li>
+              <strong>CDN / fordított proxy (weboldal):</strong> Cloudflare, Inc. (
+              <a href="https://www.cloudflare.com" target="_blank" rel="noopener noreferrer">
+                https://www.cloudflare.com
+              </a>
+              )
+            </li>
           </ul>
         </>
       ) : (
@@ -234,6 +264,13 @@ export default function PrivacyPage() {
             individual. Privacy and legal contact:{" "}
             <a href={`mailto:${site.legalEmail}`}>{site.legalEmail}</a> (general contact:{" "}
             <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>).
+          </p>
+          <p>
+            Academic and authentication data handled inside the client applications stays strictly
+            on your own device; we do not collect or access it, and therefore do not act as a GDPR
+            data controller for local client-side Neptun data. We act as data controller only for
+            direct support/legal emails you choose to send us and transiently for website
+            infrastructure requests.
           </p>
           <p>
             NHNK is an <strong>independent, unofficial</strong> application. It is not affiliated
@@ -307,11 +344,11 @@ export default function PrivacyPage() {
             information, but GitHub, like any web server, can see the requesting IP address. That
             is covered by GitHub&rsquo;s own privacy policy.
           </p>
-          <h3>5.3 Google Play</h3>
+          <h3>5.3 Google Play and Apple App Store</h3>
           <p>
-            If you installed the app from Google Play, installation and updates are subject to
-            Google&rsquo;s own data handling. We have no control over that and receive no access to
-            the data Play collects.
+            If you installed the app from Google Play or the Apple App Store, installation and
+            updates are subject to Google&rsquo;s or Apple&rsquo;s own data handling. We have no
+            control over that and receive no personal-level access to store telemetry.
           </p>
           <h3>5.4 The demo on this website</h3>
           <p>
@@ -325,6 +362,20 @@ export default function PrivacyPage() {
             fonts.gstatic.com, and the language and theme lists from GitHub. Those servers, like any
             web server, can see the requesting IP address, which is covered by Google&rsquo;s and
             GitHub&rsquo;s own privacy policies.
+          </p>
+          <h3>5.5 Cloudflare (website CDN and security)</h3>
+          <p>
+            Traffic to nhnk.hu is routed through Cloudflare, Inc.&rsquo;s content delivery and
+            security network (reverse proxy, TLS, DDoS protection, caching). As part of delivering
+            the site, Cloudflare sees visitor IP addresses and standard HTTP headers under
+            Cloudflare&rsquo;s own privacy policy.
+          </p>
+          <h3>5.6 Expo Updates (iOS app only)</h3>
+          <p>
+            The iOS application may contact Expo&rsquo;s update service (<code>u.expo.dev</code>,
+            650 Industries, Inc. / Expo) to check for application updates. During those checks, Expo
+            receives the device IP address and basic runtime/app-version metadata under Expo&rsquo;s
+            own privacy policy. The Android application does not use Expo.
           </p>
 
           <h2>6. Signing up for the closed test</h2>
@@ -370,7 +421,7 @@ export default function PrivacyPage() {
           <h2>9. Children</h2>
           <p>
             The app is intended for students in higher education and is not directed at children
-            under 13. We knowingly collect no data from children, nor from anyone else.
+            under 16. We knowingly collect no data from children, nor from anyone else.
           </p>
 
           <h2>10. Your rights and data deletion (GDPR)</h2>
@@ -419,6 +470,13 @@ export default function PrivacyPage() {
               <a href="https://vipy.hu" target="_blank" rel="noopener noreferrer">
                 https://vipy.hu
               </a>
+            </li>
+            <li>
+              <strong>CDN / reverse proxy (website):</strong> Cloudflare, Inc. (
+              <a href="https://www.cloudflare.com" target="_blank" rel="noopener noreferrer">
+                https://www.cloudflare.com
+              </a>
+              )
             </li>
           </ul>
         </>

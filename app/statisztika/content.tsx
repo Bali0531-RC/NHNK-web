@@ -453,20 +453,20 @@ export default function StatsContent({ initialStats }: { initialStats: PublicSta
           </p>
           <p className="mt-1 font-mono text-[0.6875rem] text-muted">
             {hu
-              ? `${stats.play.totalCrashes} crash · ${stats.play.totalAnrs} ANR`
-              : `${stats.play.totalCrashes} crashes · ${stats.play.totalAnrs} ANRs`}
+              ? `${stats.play.totalCrashes} crash · ${stats.play.totalAnrs} ANR (Play Vitals)`
+              : `${stats.play.totalCrashes} crashes · ${stats.play.totalAnrs} ANRs (Play Vitals)`}
           </p>
         </div>
 
         <div className="rounded-sm border border-line bg-surface p-4">
-          <p className="eyebrow">{hu ? "Play Értékelés" : "Play Rating"}</p>
+          <p className="eyebrow">{hu ? "Play Frissítések" : "Play Updates"}</p>
           <p className="tnum mt-2 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
-            {stats.play.rating.toFixed(1)} ★
+            {stats.play.totalUpdateEvents}
           </p>
           <p className="mt-1 font-mono text-[0.6875rem] text-muted">
             {hu
-              ? `${stats.play.totalUpdateEvents} sikeres frissítés`
-              : `${stats.play.totalUpdateEvents} update events`}
+              ? `${stats.play.totalInstallEvents} telepítés (Google Play)`
+              : `${stats.play.totalInstallEvents} installs (Google Play)`}
           </p>
         </div>
       </div>

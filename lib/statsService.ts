@@ -558,7 +558,16 @@ export async function getPublicStats(): Promise<PublicStatsPayload> {
       ratingCount: playRaw.ratingCount,
       totalCrashes: playRaw.totalCrashes,
       totalAnrs: playRaw.totalAnrs,
-      crashFreePercent: playRaw.totalCrashes === 0 ? 100 : 99.5,
+      crashFreePercent:
+        playRaw.totalCrashes === 0
+          ? 100
+          : Math.max(
+              0,
+              Math.round(
+                (1 - playRaw.totalCrashes / Math.max(1, totalInstallEvents + totalUpdateEvents)) *
+                  1000,
+              ) / 10,
+            ),
       latestVersionSharePercent,
       v2AdoptionPercent,
       currentVersions,
