@@ -126,23 +126,31 @@ export default function HomePage() {
         {/* Hero */}
         <section className="border-b border-line/80">
           <div className="mx-auto grid max-w-[76rem] gap-14 px-5 py-16 sm:px-8 lg:grid-cols-[1.08fr_minmax(0,0.92fr)] lg:items-center lg:gap-16 lg:py-24">
-            <div>
+            <div className="min-w-0">
               <div
-                className="nhnk-block-reveal mb-5 inline-flex flex-wrap items-center gap-2.5 rounded-full px-3.5 py-1.5 font-mono text-xs text-ink nhnk-glass-pill"
+                className="nhnk-block-reveal mb-5 inline-flex max-w-full flex-wrap items-center gap-x-2.5 gap-y-1.5 rounded-2xl px-3.5 py-2 font-mono text-[11px] leading-snug text-ink nhnk-glass-pill sm:py-1.5 sm:text-xs"
                 style={{ animationDelay: "100ms" }}
               >
-                <span className="h-2 w-2 rounded-full bg-accent animate-pulse" />
-                <span>
-                  {lang === "hu"
-                    ? "Android v2.0.11 · iOS v1.0 (nov. 30.) · 100% Crash-Free"
-                    : "Android v2.0.11 · iOS v1.0 (Nov 30) · 100% Crash-Free"}
+                <span className="inline-flex flex-wrap items-center gap-x-2 gap-y-1">
+                  <span className="inline-flex items-center gap-2 whitespace-nowrap">
+                    <span className="h-2 w-2 shrink-0 rounded-full bg-accent animate-pulse" />
+                    <span>Android v2.0.11</span>
+                  </span>
+                  <span aria-hidden="true" className="text-muted/60">·</span>
+                  <span className="whitespace-nowrap">
+                    {lang === "hu" ? "iOS v1.0 (nov. 30.)" : "iOS v1.0 (Nov 30)"}
+                  </span>
                 </span>
-                <Link
-                  href={routes.stats}
-                  className="font-semibold text-accent underline decoration-accent/50 underline-offset-4 hover:decoration-accent"
-                >
-                  {lang === "hu" ? "Statisztika →" : "Live Stats →"}
-                </Link>
+                <span aria-hidden="true" className="hidden text-muted/60 md:inline lg:hidden xl:inline">·</span>
+                <span className="inline-flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                  <span className="whitespace-nowrap">100% Crash-Free</span>
+                  <Link
+                    href={routes.stats}
+                    className="whitespace-nowrap font-semibold text-accent underline decoration-accent/50 underline-offset-4 hover:decoration-accent"
+                  >
+                    {lang === "hu" ? "Statisztika →" : "Live Stats →"}
+                  </Link>
+                </span>
               </div>
 
               <h1 className="max-w-[16ch] text-[2rem] font-semibold leading-[1.08] tracking-[-0.025em] sm:text-[2.5rem] lg:text-[3rem]">
